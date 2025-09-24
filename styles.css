@@ -1,0 +1,22 @@
+/* styles.css */
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightgray;
+    padding: 20px;
+}
+
+h1 {
+    color: blue;
+}
+
+p {
+    color: black;
+}
+
+ul {
+    list-style-type: circle;
+}
+
+li {
+    margin: 5px 0;
+}
